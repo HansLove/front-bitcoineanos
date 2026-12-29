@@ -141,7 +141,7 @@ export function Manifesto() {
                 {t("cta.subtitle")}
               </p>
               <div className="flex flex-wrap justify-center gap-4">
-                <Link href={`/${locale}#join-consensus`}>
+                <Link href={`/${locale}#club`}>
                   <Button className="bg-orange-500 hover:bg-orange-600 text-white px-8">
                     {t("cta.button1")}
                   </Button>

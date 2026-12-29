@@ -9,7 +9,7 @@ export default function ManifestoPage({
   const backLabel = params.locale === "es" ? "Volver al inicio" : "Back to home"
   return (
     <main className="min-h-screen bg-black">
-      <div className="container mx-auto px-4 pt-8 pb-4">
+      <div className="container mx-auto px-4 pt-28 pb-4">
         <Link
           href={`/${params.locale}`}
           className="inline-flex items-center gap-2 text-gray-400 hover:text-orange-500 transition-colors"

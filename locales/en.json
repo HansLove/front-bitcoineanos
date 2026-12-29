@@ -1,101 +1,98 @@
 {
   "navbar": {
-    "home": "Home",
-    "#about": "We are Bitcoiners",
-    "#specialists": "Specialists",
-    "#values": "Values",
-    "#community": "Community",
-    "language": "Language",
-    "sebitconeano": "#ImABitcoiner",
-    "mensaje": "Message 🚀"
+    "label": "Main",
+    "manifesto": "Manifesto",
+    "pesa": "The Scale",
+    "club": "The club",
+    "language": "Ver en español"
   },
-  "hero": {
-    "headline": "We Are The Consensus.",
-    "subtitle": "Bitcoin is not speculation. It is energy, sovereignty, and long-term conviction.",
-    "ctaPrimary": "Join the Community",
-    "ctaSecondary": "Start with Bitcoin",
-    "ctaTertiary": "Talk to Us"
-  },
-  "manifestoShort": {
-    "title": "The Manifesto",
-    "line1": "We don't chase noise.",
-    "line2": "We don't worship volatility.",
-    "line3": "We don't beg for permission.",
-    "line4": "We accumulate conviction.",
-    "line5": "We build infrastructure.",
-    "line6": "We mine energy into sovereignty.",
-    "line7": "Bitcoin is not a trade.",
-    "line8": "It is a long-term alignment with truth.",
-    "line9": "This is El Consenso.",
-    "readFull": "Read full manifesto"
-  },
-  "founder": {
-    "title": "Aaron Tolentino",
-    "tagline": "Founded on Infrastructure, Not Hype.",
-    "intro": "Bitcoineanos was founded by Aaron Tolentino — entrepreneur, infrastructure builder, and Bitcoin advocate.",
-    "linkText": "aarontolentino.com",
-    "whileOthers": "While others talk about price, we build systems:",
-    "bullet1": "Bitcoin mining initiatives",
-    "bullet2": "Energy-backed infrastructure",
-    "bullet3": "Community-driven growth",
-    "bullet4": "Strategic capital deployment",
-    "mission": "The mission is simple:",
-    "missionEnd": "Build conviction through action."
-  },
-  "mining": {
-    "title": "We Don't Just Talk About Bitcoin. We Mine It.",
-    "intro": "Through our mining initiatives and energy infrastructure, we participate directly in the Bitcoin network using Spoon.",
-    "introLink": "Spoon",
-    "miningNotSpec": "Mining is not speculation.",
-    "proofOfWork": "It is proof of work.",
-    "commitment": "It is commitment.",
-    "ecosystem": "Our ecosystem includes:",
-    "bullet1": "Micro-mining participation",
-    "bullet2": "Energy-backed hash allocation",
-    "bullet3": "Infrastructure development",
-    "bullet4": "Education & onboarding",
-    "closing": "Bitcoin is secured by energy. We align with that energy.",
-    "cta": "Learn About Mining"
-  },
-  "newToBitcoin": {
-    "title": "New to Bitcoin?",
-    "step1Title": "Create an exchange account",
-    "step1Desc": "We guide you through secure setup",
-    "step2Title": "Buy Bitcoin via spot market",
-    "step2Desc": "Not derivatives. Real Bitcoin.",
-    "step3Title": "Join the Community",
-    "step3Desc": "Telegram / WhatsApp",
-    "cta": "Start Now"
-  },
-  "africa": {
-    "title": "Building Across Continents.",
-    "intro": "Bitcoineanos is expanding through Africa and Latin America.",
-    "focus": "We focus on:",
-    "bullet1": "Education",
-    "bullet2": "Energy infrastructure",
-    "bullet3": "Community leadership",
-    "bullet4": "Strategic onboarding",
-    "closing": "Bitcoin belongs everywhere."
-  },
-  "joinConsensus": {
-    "title": "This Is Not a Trading Group.",
-    "intro": "This is a network of long-term thinkers.",
-    "line1": "We don't promise quick profits.",
-    "line2": "We build resilience.",
-    "line3": "We don't speculate.",
-    "line4": "We accumulate.",
-    "closing": "If you believe in sovereignty, you belong here.",
-    "ctaTelegram": "Join Telegram",
-    "ctaWhatsApp": "Message on WhatsApp"
+  "home": {
+    "hero": {
+      "title1": "Slow",
+      "title2": "burn",
+      "alt": "The Bitcoineanos volcano at night, glowing lava running down its slopes",
+      "subtitle": "We are bitcoiners who save together. A little, every week, in hard money, until it becomes a mountain.",
+      "cta": "Enter the Savings Club",
+      "ctaPesa": "Try The Scale"
+    },
+    "manifiesto": {
+      "verse": "“A false balance is abomination to the LORD: but a just weight is his delight.”",
+      "verseRef": "Proverbs 11:1",
+      "title": "We work, and work deserves a measure that <em>never changes in secret.</em>",
+      "ahorro": {
+        "title": "Saving",
+        "text": "We set aside first and spend later. A little, but every week."
+      },
+      "equipo": {
+        "title": "Teamwork",
+        "text": "We buy from, teach and look after each other. Money keeps circulating among us."
+      },
+      "duro": {
+        "title": "Hard money",
+        "text": "Nobody can print our effort. Each of us holds our own keys."
+      },
+      "cabal": {
+        "title": "The just weight",
+        "text": "Honest numbers, even when they hurt. We do not promise wealth. We promise consistency."
+      }
+    },
+    "pesa": {
+      "title": "The Scale",
+      "intro": "Weigh your savings against real prices. Move the date and see what would have happened, in good times and bad.",
+      "amount": "I set aside each week, in Mexican pesos",
+      "amountLabel": "Weekly savings in Mexican pesos",
+      "since": "Since",
+      "worst": "The worst date",
+      "today": "Today it would be worth, in Mexican pesos",
+      "saved": "You set aside <b>{total}</b> over {n} weeks.",
+      "up": "You are up {dif}%.",
+      "down": "You are down {dif}%. We show you that too.",
+      "even": "You broke even.",
+      "sats": "You would hold {sats} sats, secured with your own keys.",
+      "legendValue": "Value in pesos",
+      "legendSaved": "What you set aside",
+      "peak": "Highest point: {max}",
+      "chartAlt": "Chart since {desde}: you set aside {total} and today it would be worth {hoy}",
+      "note": "Based on Bitcoin's weekly close on Kraken and the monthly average dollar to peso rate, as of {fecha}, excluding fees. This is historical data, not a promise: Bitcoin rises and falls hard."
+    },
+    "volcan": {
+      "title": "Every week you keep your word, <em>the lava flows.</em>",
+      "commitment": "My commitment, in weeks",
+      "alt": "Volcano lit up to week {semana} of {plazo}",
+      "week": "Week {semana} of {plazo}",
+      "ready": "Ready to ignite",
+      "done": "Volcano complete",
+      "left": "{n} to go"
+    },
+    "club": {
+      "title": "The Savings <em>Club</em>",
+      "text": "Few people, behind closed doors. Nobody asks how much you have. Only whether you kept your week.",
+      "cta": "Enter the club",
+      "step1": {
+        "title": "Pick your number",
+        "text": "An amount you can repeat every week without touching your basic expenses."
+      },
+      "step2": {
+        "title": "Buy on Aureo",
+        "text": "You exchange your pesos and the Bitcoin goes to your own wallet. The club never touches your money."
+      },
+      "step3": {
+        "title": "Hold on to it",
+        "text": "We write to you every week. You follow through, tell us, and we keep going."
+      },
+      "aureo": "Open my Aureo account",
+      "affiliate": "Affiliate link: Aaron earns a commission if you use it.",
+      "help": "Start with the club"
+    },
+    "fundador": {
+      "alt": "Aaron Tolentino, founder of Bitcoineanos, sitting on a sofa in a blue blazer",
+      "quote": "“I would rather truly walk with a few people than talk to everyone.”",
+      "role": "Aaron Tolentino, founder."
+    }
   },
   "footer": {
-    "manifesto": "Manifesto",
-    "mining": "Mining",
-    "founder": "Founder",
-    "contact": "Contact",
-    "telegram": "Telegram",
-    "whatsapp": "WhatsApp",
-    "copy": "Copyright © 2024 Bitcoineanos. All rights reserved."
+    "manifesto": "Full manifesto",
+    "disclaimer": "This is not financial advice. Save only what you can set aside without affecting your basic expenses."
   },
   "uptitle1": "What does it mean ",
   "uptitle2": "to be a Bitcoiner?",
@@ -146,8 +143,7 @@
   "funnel_subtitle": "Join our community where we are united by proof of work, savings, consensus, consistency, intensity and internal revolution.",
   "funnel_form_title": "Register your interest",
   "funnel_success_title": "Welcome to the Bitcoineanos Community!",
-  "funnel_success_message": "We have sent you a confirmation email. You will soon receive access to our exclusive community."
-  ,
+  "funnel_success_message": "We have sent you a confirmation email. You will soon receive access to our exclusive community.",
   "specialists_title": "Experts at your service",
   "specialists_subtitle": "If you want to go deeper, we have specialists ready to guide you on the technical, human and strategic fronts.",
   "specialists_cta": "Talk to a specialist",

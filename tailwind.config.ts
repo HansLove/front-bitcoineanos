@@ -10,11 +10,23 @@ const config: Config = {
 	theme: {
 		extend: {
 			fontFamily: {
+				bodoni: ['var(--font-bodoni)', 'Didot', 'Georgia', 'serif'],
+				hanken: ['var(--font-hanken)', 'Helvetica Neue', 'Arial', 'sans-serif'],
 				spaceGrotesk: ["'Space Grotesk'", "sans-serif"],
 				emoji: ["Noto Color Emoji", "sans-serif"],
 				workSans: ["'Work Sans'", "sans-serif"],
 			},
 			colors: {
+				obsidiana: '#0b0a0a',
+				tinta: '#140c07',
+				hueso: '#f4ece4',
+				humo: '#cfc3b8',
+				ceniza: '#b9aca1',
+				roca: '#6b5a4e',
+				veta: '#3a302a',
+				lava: '#ff6a1f',
+				brasa: '#ff8a47',
+				ascua: '#ffb27a',
 				background: 'hsl(var(--background))',
 				foreground: 'hsl(var(--foreground))',
 				card: {

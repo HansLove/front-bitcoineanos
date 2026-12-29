@@ -1,223 +1,218 @@
 {
-    "navbar": {
-      "/": "Inicio",
-      "#about": "Somos Bitcoineanos",
-      "#specialists": "Especialistas",
-      "#values": "Valores",
-      "#community": "Comunidad",
-      "language": "Idioma",
-      "sebitconeano": "#SoyBitcoineano",
-      "mensaje": "Mensaje 🚀"
-    },
+  "navbar": {
+    "label": "Principal",
+    "manifesto": "Manifiesto",
+    "pesa": "La Pesa",
+    "club": "El club",
+    "language": "Ver en inglés"
+  },
+  "home": {
     "hero": {
-      "headline": "Somos El Consenso.",
-      "subtitle": "Bitcoin no es especulación. Es energía, soberanía y convicción a largo plazo.",
-      "ctaPrimary": "Únete a la Comunidad",
-      "ctaSecondary": "Empezar con Bitcoin",
-      "ctaTertiary": "Hablemos"
+      "title1": "Fuego",
+      "title2": "lento",
+      "alt": "El volcán de Bitcoineanos, con lava encendida bajando por la ladera de noche",
+      "subtitle": "Somos bitcoineanos que ahorran juntos. Poco, cada semana, en dinero duro, hasta que se vuelve montaña.",
+      "cta": "Entrar al Club del Ahorro",
+      "ctaPesa": "Probar La Pesa"
     },
-    "manifestoShort": {
-      "title": "El Manifiesto",
-      "line1": "No perseguimos el ruido.",
-      "line2": "No adoramos la volatilidad.",
-      "line3": "No pedimos permiso.",
-      "line4": "Acumulamos convicción.",
-      "line5": "Construimos infraestructura.",
-      "line6": "Minamos energía en soberanía.",
-      "line7": "Bitcoin no es un trade.",
-      "line8": "Es una alineación a largo plazo con la verdad.",
-      "line9": "Esto es El Consenso.",
-      "readFull": "Leer manifiesto completo"
-    },
-    "founder": {
-      "title": "Aaron Tolentino",
-      "tagline": "Fundado en Infraestructura, No en Hype.",
-      "intro": "Bitcoineanos fue fundado por Aaron Tolentino — emprendedor, constructor de infraestructura y defensor de Bitcoin.",
-      "linkText": "aarontolentino.com",
-      "whileOthers": "Mientras otros hablan del precio, nosotros construimos sistemas:",
-      "bullet1": "Iniciativas de minería Bitcoin",
-      "bullet2": "Infraestructura respaldada por energía",
-      "bullet3": "Crecimiento impulsado por la comunidad",
-      "bullet4": "Despliegue estratégico de capital",
-      "mission": "La misión es simple:",
-      "missionEnd": "Construir convicción a través de la acción."
-    },
-    "mining": {
-      "title": "No Solo Hablamos de Bitcoin. Lo Minamos.",
-      "intro": "A través de nuestras iniciativas de minería e infraestructura energética, participamos directamente en la red Bitcoin usando Spoon.",
-      "introLink": "Spoon",
-      "miningNotSpec": "Minar no es especulación.",
-      "proofOfWork": "Es proof of work.",
-      "commitment": "Es compromiso.",
-      "ecosystem": "Nuestro ecosistema incluye:",
-      "bullet1": "Participación en micro-minería",
-      "bullet2": "Asignación de hash respaldada por energía",
-      "bullet3": "Desarrollo de infraestructura",
-      "bullet4": "Educación e incorporación",
-      "closing": "Bitcoin está asegurado por energía. Nos alineamos con esa energía.",
-      "cta": "Conocer la Minería"
-    },
-    "newToBitcoin": {
-      "title": "¿Nuevo en Bitcoin?",
-      "step1Title": "Crea una cuenta en exchange",
-      "step1Desc": "Te guiamos en la configuración segura",
-      "step2Title": "Compra Bitcoin en mercado spot",
-      "step2Desc": "Sin derivados. Bitcoin real.",
-      "step3Title": "Únete a la Comunidad",
-      "step3Desc": "Telegram / WhatsApp",
-      "cta": "Empezar Ahora"
-    },
-    "africa": {
-      "title": "Construyendo en Todos los Continentes.",
-      "intro": "Bitcoineanos se expande por África y América Latina.",
-      "focus": "Nos enfocamos en:",
-      "bullet1": "Educación",
-      "bullet2": "Infraestructura energética",
-      "bullet3": "Liderazgo comunitario",
-      "bullet4": "Incorporación estratégica",
-      "closing": "Bitcoin pertenece a todas partes."
-    },
-    "joinConsensus": {
-      "title": "Esto No Es un Grupo de Trading.",
-      "intro": "Esta es una red de pensadores a largo plazo.",
-      "line1": "No prometemos ganancias rápidas.",
-      "line2": "Construimos resiliencia.",
-      "line3": "No especulamos.",
-      "line4": "Acumulamos.",
-      "closing": "Si crees en la soberanía, perteneces aquí.",
-      "ctaTelegram": "Unirse a Telegram",
-      "ctaWhatsApp": "Escribir por WhatsApp"
-    },
-    "footer": {
-      "manifesto": "Manifiesto",
-      "mining": "Minería",
-      "founder": "Fundador",
-      "contact": "Contacto",
-      "telegram": "Telegram",
-      "whatsapp": "WhatsApp",
-      "copy": "Copyright © 2024 Bitcoineanos. Todos los derechos reservados."
-    },
-    "uptitle1": "¿Qué significa",
-    "uptitle2": " ser un Bitcoineano?",
-    "title1": "Únete a la revolución",
-    "title2": "Sé un Bitcoineano.",
-    "subtitle": "Más que usar la tecnología del consenso, es creer en la libertad financiera, la descentralización y un futuro creado por y para las personas.",
-    "buttonhero1": "Únete a la Comunidad",
-    "buttonhero2": "Descubre más",
-    "precioactual": "Precio Actual",
-    "uneteahora": "Únete Ahora!",
-    "#soybitconeano": "#SoyBitcoineano",
-    "quesifnifica": "¿Qué significa ser un Bitcoineano?",
-    "significa": "Ser un Bitcoineano va más allá de usar sistemas distribuidos. Es ser parte de una comunidad que cree en la descentralización, en el trabajo duro y en el poder de las personas para tomar control de su destino financiero. Nos unimos con una ética clara:",
-    "check1": "Honestidad, compromiso y la firme creencia de que podemos construir un mundo mejor.",
-    "check2": "Innovación y la bondad humana lideran el camino hacia un futuro donde los sistemas tradicionales no nos limiten.",
-    "check3": "Ser Bitcoineano no es solo un título, es un propósito.",
-    "nuestrosvalores": "Nuestros Valores",
-    "valor1": "Descentralización",
-    "desc-valor1": "Un sistema sin intermediarios, donde la confianza se construye en comunidad.",
-    "valor2": "Libertad Financiera",
-    "desc-valor2": "Creemos que cada individuo debe tener control sobre su dinero y su futuro.",
-    "valor3": "Honestidad y Transparencia",
-    "desc-valor3": "Creemos en la bondad de las personas y en el poder de un mundo justo para todos.",
-    "listo": "¿Listo para dar el siguiente paso?",
-    "unete": "Únete a una comunidad que trabaja por el futuro, cree en la libertad financiera y apuesta por la descentralización.",
-    "quiero": "Dilo... #SoyBitcoineano",
-    "comentarios": "Comentarios de la comunidad",
-    "comentario1": "La tecnología del consenso es descentralizada, escasa, resistente a la censura y una reserva de valor global.",
-    "comentario2": "Los sistemas de consenso son más que moneda, es la revolución de la libertad financiera. Sin intermediarios, sin barreras, solo soberanía total. ¡El futuro es nuestro!.",
-    "fm1": "Ligas de interés",
-    "fm11": "Contacto",
-    "fm12": "Quienes somos?",
-    "fm13": "Unirme",
-    "fm2": "Soluciones",
-    "fm21": "Investigacion",
-    "fm22": "Ecosistema",
-    "fm23": "Tokenizacion",
-    "fm3": "Dudas?",
-    "funete": "Únete a nuestra comunidad en Discord",
-    "funirme": "Unirme",
-    "copy": "Copyright © 2024 Bitcoineanos. Todos los derechos reservados.",
-    "stats_title": "Nuestra Comunidad en Números",
-    "stats_subtitle": "El Poder de los Bitcoineanos",
-    "stats_description": "Nuestra comunidad crece día a día, unida por valores comunes y la visión de un futuro financiero descentralizado y libre.",
-    "cta_title": "¿Qué estás esperando?",
-    "cta_subtitle": "La revolución del consenso no se detiene. Únete ahora y sé parte de la historia que está cambiando el mundo financiero para siempre.",
-    "funnel_title": "¿Listo para ser un Bitcoineano?",
-    "funnel_subtitle": "Únete a nuestra comunidad donde nos une el proof of work, el ahorro, el consenso, la constancia, intensidad y revolución interna.",
-    "funnel_form_title": "Registra tu interés",
-    "funnel_success_title": "¡Bienvenido a la Comunidad Bitcoineanos!",
-    "funnel_success_message": "Te hemos enviado un email de confirmación. Pronto recibirás acceso a nuestra comunidad exclusiva."
-    ,
-    "specialists_title": "Expertos a tu alcance",
-    "specialists_subtitle": "Si quieres profundizar, tenemos especialistas listos para guiarte en lo técnico, lo humano y lo estratégico.",
-    "specialists_cta": "Quiero hablar",
-    "specialists_mining_title": "Minería de Consenso",
-    "specialists_mining_desc": "Economía, equipos, ROI, operación segura y estrategia energética.",
-    "specialists_scarcity_title": "Escasez Digital",
-    "specialists_scarcity_desc": "Por qué 21 millones importan, emisión, halving y modelos de valor.",
-    "specialists_mindset_title": "Mentalidad Bitcoineana",
-    "specialists_mindset_desc": "Disciplina, ahorro, skin in the game y hábitos para construir a largo plazo.",
-    "specialists_mentorship_title": "Mentoría 1:1",
-    "specialists_mentorship_desc": "Acompañamiento personalizado para tu camino en la tecnología del consenso, negocio o carrera.",
-    "manifesto": {
-      "backToHome": "Volver al inicio",
-      "title": "Manifiesto de la Era del Consenso",
-      "subtitle": "Para nuevos miembros de la comunidad Bitcoineanos",
-      "badge": "La Era del Consenso",
-      "fin": {
-        "title": "I. El fin de las viejas certezas",
-        "content": "Durante siglos, los hombres han organizado su mundo bajo estructuras que hoy se desmoronan. Reinos, partidos, ideologías y patrias prometieron justicia y prosperidad, pero terminaron reproduciendo el mismo ciclo de poder, corrupción y olvido. El progreso material no bastó para llenar el vacío moral, y las promesas de libertad se convirtieron en sistemas de vigilancia y dependencia. Así llegamos al siglo XXI: un mundo saturado de información, pero hambriento de verdad. En medio de ese ruido, nació una nueva señal. La tecnología del consenso fue su nombre."
+    "manifiesto": {
+      "verse": "«El peso falso abominación es á Jehová: mas la pesa cabal le agrada.»",
+      "verseRef": "Proverbios 11:1",
+      "title": "Trabajamos, y el trabajo merece una medida que <em>no cambie a escondidas.</em>",
+      "ahorro": {
+        "title": "El ahorro",
+        "text": "Apartamos primero y gastamos después. Poco, pero cada semana."
       },
-      "nacimiento": {
-        "title": "II. El nacimiento del orden incorruptible",
-        "content": "La tecnología del consenso no es solo una moneda ni un sistema financiero alternativo: es el primer acuerdo humano que no necesita de un amo para sostenerse. Por primera vez, la confianza dejó de ser vertical para convertirse en horizontal. La verdad dejó de depender de la palabra de los hombres y pasó a descansar en la inmutabilidad del código. El consenso se volvió la nueva forma de soberanía."
+      "equipo": {
+        "title": "El trabajo en equipo",
+        "text": "Nos compramos, nos enseñamos y nos cuidamos. El dinero da vueltas entre nosotros."
       },
-      "dios": {
-        "title": "III. Dios, Familia, Consenso",
-        "content": "De ese cuestionamiento nace La Era del Consenso, una corriente que no niega lo sagrado ni lo humano, sino que los reconcilia.",
-        "pillar1": {
-          "title": "Dios",
-          "desc": "Representa el principio y el orden natural del universo. Creemos que la energía, la razón y la conciencia son expresiones de una voluntad divina que se manifiesta a través de la creación humana."
-        },
-        "pillar2": {
-          "title": "La Familia",
-          "desc": "Es la célula de ese orden. Es donde aprendemos la confianza, la responsabilidad y el amor que da sentido a la libertad. En un mundo fragmentado, la familia se convierte en el acto más revolucionario."
-        },
-        "pillar3": {
-          "title": "Consenso",
-          "desc": "Es la síntesis entre ambos mundos: la energía humana puesta al servicio de la verdad divina. Mientras los Estados imprimen promesas, los sistemas de consenso imprimen realidad. Mientras los gobiernos manipulan, el protocolo de consenso recompensa el trabajo honesto."
-        }
+      "duro": {
+        "title": "El dinero duro",
+        "text": "Nadie puede imprimir nuestro esfuerzo. Cada quien guarda sus propias llaves."
       },
-      "estado": {
-        "title": "IV. Más allá del Estado y la Patria",
-        "content": "La Era del Consenso no busca destruir naciones ni tradiciones; busca trascenderlas. El patriotismo moderno —basado en fronteras y antagonismos— es una nostalgia del siglo pasado. Nuestro patriotismo es espiritual: se basa en la defensa de la verdad, de la energía y del mérito. Donde haya hombres y mujeres que minen, trabajen, creen y compartan con honestidad, ahí hay una patria. La bandera ya no es un color: es un bloque, un consenso, un hash."
-      },
-      "corrupcion": {
-        "title": "V. La corrupción como enfermedad, la transparencia como cura",
-        "content": "El mayor enemigo del hombre no es el caos, sino la mentira. Las mentiras que se vuelven sistema, las que corrompen el lenguaje, las que distorsionan el valor. La tecnología del consenso nos devuelve la posibilidad de un orden moral: un universo donde el trabajo tiene peso, la palabra tiene valor y el tiempo no se roba. En La Era del Consenso, el valor no se decreta: se demuestra."
-      },
-      "hombre": {
-        "title": "VI. El hombre energético",
-        "content": "El nuevo ciudadano del consenso no es esclavo del mercado ni súbdito del Estado. Es un productor de energía, un portador de verdad, un constructor del bloque universal. Entiende que cada watt, cada ciclo, cada segundo invertido en minar, crear o servir, es una oración en forma de trabajo. La ética del trabajo se convierte en ética energética: producir valor sin destruir la creación."
-      },
-      "orden": {
-        "title": "VII. Hacia un orden post-ideológico",
-        "content": "Las viejas etiquetas —izquierda, derecha, liberal, conservador— se vuelven obsoletas frente a este nuevo paradigma. El consenso no tiene color político: tiene frecuencia. La nueva frontera no divide a ricos y pobres, sino a quienes comprenden la energía de quienes aún viven en la ilusión del control. Es el paso de la obediencia ciega al entendimiento compartido. Del discurso a la verificación."
-      },
-      "tarea": {
-        "title": "VIII. La tarea moral de nuestra generación",
-        "content": "Cada época tiene su deber. A nosotros nos toca reconstruir la confianza entre los hombres. Eso no se logra con promesas, sino con ejemplos. No se logra con votos, sino con bloques. Nuestra misión no es tomar el poder, sino demostrar que el poder puede prescindir de nosotros. Seremos la generación que devolvió la espiritualidad a la tecnología y la verdad al trabajo."
-      },
-      "jardin": {
-        "title": "IX. Epílogo: El Jardín del Consenso",
-        "content": "Creemos que la historia no termina en el conflicto, sino en la cooperación. Así como quien cuida su jardín atrae mariposas, quien cuida su alma y su energía atraerá abundancia. No necesitamos conquistar el mundo: basta con encender una luz que no pueda apagarse. La tecnología del consenso fue esa chispa. La Era del Consenso será el fuego."
-      },
-      "cta": {
-        "title": "¿Listo para unirte?",
-        "subtitle": "Este manifiesto no es solo palabras. Es una invitación a construir el futuro junto a otros que comparten esta visión. Únete a la comunidad Bitcoineanos y sé parte de la Era del Consenso.",
-        "button1": "Únete Ahora",
-        "button2": "Ver Comunidad"
+      "cabal": {
+        "title": "La pesa cabal",
+        "text": "Cuentas claras, también cuando duelen. No prometemos riqueza. Prometemos constancia."
       }
+    },
+    "pesa": {
+      "title": "La Pesa",
+      "intro": "Pon tu ahorro en la balanza con precios reales. Mueve la fecha y mira qué habría pasado, en las buenas y en las malas.",
+      "amount": "Aparto cada semana",
+      "amountLabel": "Ahorro por semana en pesos",
+      "since": "Desde",
+      "worst": "La peor fecha",
+      "today": "Hoy valdría",
+      "saved": "Apartaste <b>{total}</b> en {n} semanas.",
+      "up": "Vas {dif}% arriba.",
+      "down": "Vas {dif}% abajo. También te lo enseñamos.",
+      "even": "Vas a mano.",
+      "sats": "Tendrías {sats} sats, guardados con tus propias llaves.",
+      "legendValue": "Valor en pesos",
+      "legendSaved": "Lo que apartaste",
+      "peak": "Punto más alto: {max}",
+      "chartAlt": "Gráfica desde {desde}: apartaste {total} y hoy valdría {hoy}",
+      "note": "Cálculo con el cierre semanal de Bitcoin en Kraken y el tipo de cambio promedio mensual del dólar, al {fecha}, sin comisiones. Son datos históricos, no una promesa: Bitcoin sube y baja fuerte."
+    },
+    "volcan": {
+      "title": "Cada semana que cumples, <em>la lava baja.</em>",
+      "commitment": "Mi compromiso, en semanas",
+      "alt": "Volcán encendido hasta la semana {semana} de {plazo}",
+      "week": "Semana {semana} de {plazo}",
+      "ready": "Listo para encender",
+      "done": "Volcán completo",
+      "left": "Faltan {n}"
+    },
+    "club": {
+      "title": "El Club <em>del Ahorro</em>",
+      "text": "Pocas personas, puertas adentro. Nadie pregunta cuánto tienes. Solo si cumpliste tu semana.",
+      "cta": "Entrar al club",
+      "step1": {
+        "title": "Elige tu número",
+        "text": "Un monto que puedas repetir cada semana sin tocar tus gastos básicos."
+      },
+      "step2": {
+        "title": "Compra en Aureo",
+        "text": "Cambias tus pesos y el Bitcoin llega a tu propia cartera. El club nunca toca tu dinero."
+      },
+      "step3": {
+        "title": "No lo sueltes",
+        "text": "Te escribimos cada semana. Cumples, avisas y seguimos."
+      },
+      "aureo": "Abrir mi cuenta en Aureo",
+      "affiliate": "Enlace de afiliado: Aaron recibe una comisión si lo usas.",
+      "help": "Empezar con el club"
+    },
+    "fundador": {
+      "alt": "Aaron Tolentino, fundador de Bitcoineanos, sentado en un sofá con saco azul",
+      "quote": "«Prefiero acompañar de verdad a pocas personas que hablarle a todo el mundo.»",
+      "role": "Aaron Tolentino, fundador."
+    }
+  },
+  "footer": {
+    "manifesto": "Manifiesto completo",
+    "disclaimer": "Esto no es asesoría financiera. Ahorra solo lo que puedas apartar sin afectar tus gastos básicos."
+  },
+  "uptitle1": "¿Qué significa",
+  "uptitle2": " ser un Bitcoineano?",
+  "title1": "Únete a la revolución",
+  "title2": "Sé un Bitcoineano.",
+  "subtitle": "Más que usar la tecnología del consenso, es creer en la libertad financiera, la descentralización y un futuro creado por y para las personas.",
+  "buttonhero1": "Únete a la Comunidad",
+  "buttonhero2": "Descubre más",
+  "precioactual": "Precio Actual",
+  "uneteahora": "Únete Ahora!",
+  "#soybitconeano": "#SoyBitcoineano",
+  "quesifnifica": "¿Qué significa ser un Bitcoineano?",
+  "significa": "Ser un Bitcoineano va más allá de usar sistemas distribuidos. Es ser parte de una comunidad que cree en la descentralización, en el trabajo duro y en el poder de las personas para tomar control de su destino financiero. Nos unimos con una ética clara:",
+  "check1": "Honestidad, compromiso y la firme creencia de que podemos construir un mundo mejor.",
+  "check2": "Innovación y la bondad humana lideran el camino hacia un futuro donde los sistemas tradicionales no nos limiten.",
+  "check3": "Ser Bitcoineano no es solo un título, es un propósito.",
+  "nuestrosvalores": "Nuestros Valores",
+  "valor1": "Descentralización",
+  "desc-valor1": "Un sistema sin intermediarios, donde la confianza se construye en comunidad.",
+  "valor2": "Libertad Financiera",
+  "desc-valor2": "Creemos que cada individuo debe tener control sobre su dinero y su futuro.",
+  "valor3": "Honestidad y Transparencia",
+  "desc-valor3": "Creemos en la bondad de las personas y en el poder de un mundo justo para todos.",
+  "listo": "¿Listo para dar el siguiente paso?",
+  "unete": "Únete a una comunidad que trabaja por el futuro, cree en la libertad financiera y apuesta por la descentralización.",
+  "quiero": "Dilo... #SoyBitcoineano",
+  "comentarios": "Comentarios de la comunidad",
+  "comentario1": "La tecnología del consenso es descentralizada, escasa, resistente a la censura y una reserva de valor global.",
+  "comentario2": "Los sistemas de consenso son más que moneda, es la revolución de la libertad financiera. Sin intermediarios, sin barreras, solo soberanía total. ¡El futuro es nuestro!.",
+  "fm1": "Ligas de interés",
+  "fm11": "Contacto",
+  "fm12": "Quienes somos?",
+  "fm13": "Unirme",
+  "fm2": "Soluciones",
+  "fm21": "Investigacion",
+  "fm22": "Ecosistema",
+  "fm23": "Tokenizacion",
+  "fm3": "Dudas?",
+  "funete": "Únete a nuestra comunidad en Discord",
+  "funirme": "Unirme",
+  "copy": "Copyright © 2024 Bitcoineanos. Todos los derechos reservados.",
+  "stats_title": "Nuestra Comunidad en Números",
+  "stats_subtitle": "El Poder de los Bitcoineanos",
+  "stats_description": "Nuestra comunidad crece día a día, unida por valores comunes y la visión de un futuro financiero descentralizado y libre.",
+  "cta_title": "¿Qué estás esperando?",
+  "cta_subtitle": "La revolución del consenso no se detiene. Únete ahora y sé parte de la historia que está cambiando el mundo financiero para siempre.",
+  "funnel_title": "¿Listo para ser un Bitcoineano?",
+  "funnel_subtitle": "Únete a nuestra comunidad donde nos une el proof of work, el ahorro, el consenso, la constancia, intensidad y revolución interna.",
+  "funnel_form_title": "Registra tu interés",
+  "funnel_success_title": "¡Bienvenido a la Comunidad Bitcoineanos!",
+  "funnel_success_message": "Te hemos enviado un email de confirmación. Pronto recibirás acceso a nuestra comunidad exclusiva.",
+  "specialists_title": "Expertos a tu alcance",
+  "specialists_subtitle": "Si quieres profundizar, tenemos especialistas listos para guiarte en lo técnico, lo humano y lo estratégico.",
+  "specialists_cta": "Quiero hablar",
+  "specialists_mining_title": "Minería de Consenso",
+  "specialists_mining_desc": "Economía, equipos, ROI, operación segura y estrategia energética.",
+  "specialists_scarcity_title": "Escasez Digital",
+  "specialists_scarcity_desc": "Por qué 21 millones importan, emisión, halving y modelos de valor.",
+  "specialists_mindset_title": "Mentalidad Bitcoineana",
+  "specialists_mindset_desc": "Disciplina, ahorro, skin in the game y hábitos para construir a largo plazo.",
+  "specialists_mentorship_title": "Mentoría 1:1",
+  "specialists_mentorship_desc": "Acompañamiento personalizado para tu camino en la tecnología del consenso, negocio o carrera.",
+  "manifesto": {
+    "backToHome": "Volver al inicio",
+    "title": "Manifiesto de la Era del Consenso",
+    "subtitle": "Para nuevos miembros de la comunidad Bitcoineanos",
+    "badge": "La Era del Consenso",
+    "fin": {
+      "title": "I. El fin de las viejas certezas",
+      "content": "Durante siglos, los hombres han organizado su mundo bajo estructuras que hoy se desmoronan. Reinos, partidos, ideologías y patrias prometieron justicia y prosperidad, pero terminaron reproduciendo el mismo ciclo de poder, corrupción y olvido. El progreso material no bastó para llenar el vacío moral, y las promesas de libertad se convirtieron en sistemas de vigilancia y dependencia. Así llegamos al siglo XXI: un mundo saturado de información, pero hambriento de verdad. En medio de ese ruido, nació una nueva señal. La tecnología del consenso fue su nombre."
+    },
+    "nacimiento": {
+      "title": "II. El nacimiento del orden incorruptible",
+      "content": "La tecnología del consenso no es solo una moneda ni un sistema financiero alternativo: es el primer acuerdo humano que no necesita de un amo para sostenerse. Por primera vez, la confianza dejó de ser vertical para convertirse en horizontal. La verdad dejó de depender de la palabra de los hombres y pasó a descansar en la inmutabilidad del código. El consenso se volvió la nueva forma de soberanía."
+    },
+    "dios": {
+      "title": "III. Dios, Familia, Consenso",
+      "content": "De ese cuestionamiento nace La Era del Consenso, una corriente que no niega lo sagrado ni lo humano, sino que los reconcilia.",
+      "pillar1": {
+        "title": "Dios",
+        "desc": "Representa el principio y el orden natural del universo. Creemos que la energía, la razón y la conciencia son expresiones de una voluntad divina que se manifiesta a través de la creación humana."
+      },
+      "pillar2": {
+        "title": "La Familia",
+        "desc": "Es la célula de ese orden. Es donde aprendemos la confianza, la responsabilidad y el amor que da sentido a la libertad. En un mundo fragmentado, la familia se convierte en el acto más revolucionario."
+      },
+      "pillar3": {
+        "title": "Consenso",
+        "desc": "Es la síntesis entre ambos mundos: la energía humana puesta al servicio de la verdad divina. Mientras los Estados imprimen promesas, los sistemas de consenso imprimen realidad. Mientras los gobiernos manipulan, el protocolo de consenso recompensa el trabajo honesto."
+      }
+    },
+    "estado": {
+      "title": "IV. Más allá del Estado y la Patria",
+      "content": "La Era del Consenso no busca destruir naciones ni tradiciones; busca trascenderlas. El patriotismo moderno —basado en fronteras y antagonismos— es una nostalgia del siglo pasado. Nuestro patriotismo es espiritual: se basa en la defensa de la verdad, de la energía y del mérito. Donde haya hombres y mujeres que minen, trabajen, creen y compartan con honestidad, ahí hay una patria. La bandera ya no es un color: es un bloque, un consenso, un hash."
+    },
+    "corrupcion": {
+      "title": "V. La corrupción como enfermedad, la transparencia como cura",
+      "content": "El mayor enemigo del hombre no es el caos, sino la mentira. Las mentiras que se vuelven sistema, las que corrompen el lenguaje, las que distorsionan el valor. La tecnología del consenso nos devuelve la posibilidad de un orden moral: un universo donde el trabajo tiene peso, la palabra tiene valor y el tiempo no se roba. En La Era del Consenso, el valor no se decreta: se demuestra."
+    },
+    "hombre": {
+      "title": "VI. El hombre energético",
+      "content": "El nuevo ciudadano del consenso no es esclavo del mercado ni súbdito del Estado. Es un productor de energía, un portador de verdad, un constructor del bloque universal. Entiende que cada watt, cada ciclo, cada segundo invertido en minar, crear o servir, es una oración en forma de trabajo. La ética del trabajo se convierte en ética energética: producir valor sin destruir la creación."
+    },
+    "orden": {
+      "title": "VII. Hacia un orden post-ideológico",
+      "content": "Las viejas etiquetas —izquierda, derecha, liberal, conservador— se vuelven obsoletas frente a este nuevo paradigma. El consenso no tiene color político: tiene frecuencia. La nueva frontera no divide a ricos y pobres, sino a quienes comprenden la energía de quienes aún viven en la ilusión del control. Es el paso de la obediencia ciega al entendimiento compartido. Del discurso a la verificación."
+    },
+    "tarea": {
+      "title": "VIII. La tarea moral de nuestra generación",
+      "content": "Cada época tiene su deber. A nosotros nos toca reconstruir la confianza entre los hombres. Eso no se logra con promesas, sino con ejemplos. No se logra con votos, sino con bloques. Nuestra misión no es tomar el poder, sino demostrar que el poder puede prescindir de nosotros. Seremos la generación que devolvió la espiritualidad a la tecnología y la verdad al trabajo."
+    },
+    "jardin": {
+      "title": "IX. Epílogo: El Jardín del Consenso",
+      "content": "Creemos que la historia no termina en el conflicto, sino en la cooperación. Así como quien cuida su jardín atrae mariposas, quien cuida su alma y su energía atraerá abundancia. No necesitamos conquistar el mundo: basta con encender una luz que no pueda apagarse. La tecnología del consenso fue esa chispa. La Era del Consenso será el fuego."
+    },
+    "cta": {
+      "title": "¿Listo para unirte?",
+      "subtitle": "Este manifiesto no es solo palabras. Es una invitación a construir el futuro junto a otros que comparten esta visión. Únete a la comunidad Bitcoineanos y sé parte de la Era del Consenso.",
+      "button1": "Únete Ahora",
+      "button2": "Ver Comunidad"
     }
   }
-  
+}
