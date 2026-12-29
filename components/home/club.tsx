@@ -1,13 +1,14 @@
 "use client"
 
-import { useTranslations } from "next-intl"
-import { AUREO_URL, CLUB_URL } from "@/lib/links"
+import { useLocale, useTranslations } from "next-intl"
+import { CLUB_URL, aureoUrl } from "@/lib/links"
 import { btnLava } from "./ui"
 
 const btnPaso = "mt-4 inline-flex min-h-[50px] items-center whitespace-nowrap rounded-full border border-brasa px-5 font-semibold transition-colors hover:border-ascua hover:text-ascua"
 
 export function Club() {
   const t = useTranslations("home.club")
+  const locale = useLocale()
 
   return (
     <section id="club" className="mx-auto grid max-w-[1240px] gap-x-[88px] gap-y-16 px-6 pt-32 md:grid-cols-2 md:pt-44">
@@ -25,14 +26,12 @@ export function Club() {
             <div>
               <h3 className="mb-1.5 text-[22px] font-semibold">{t(`step${i}.title`)}</h3>
               <p className="text-humo">{t(`step${i}.text`)}</p>
-              {i === 2 && (AUREO_URL ? (
+              {i === 2 && (
                 <>
-                  <a href={AUREO_URL} target="_blank" rel="sponsored noopener noreferrer" className={btnPaso}>{t("aureo")}</a>
+                  <a href={aureoUrl(locale)} target="_blank" rel="sponsored noopener noreferrer" className={btnPaso}>{t("aureo")}</a>
                   <p className="mt-3 text-[15px] text-ceniza">{t("affiliate")}</p>
                 </>
-              ) : (
-                <a href={CLUB_URL} className={btnPaso}>{t("help")}</a>
-              ))}
+              )}
             </div>
           </li>
         ))}
