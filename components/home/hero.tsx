@@ -34,6 +34,9 @@ export function Hero() {
         <div aria-hidden className="absolute inset-x-0 -bottom-px h-[38%] bg-gradient-to-b from-transparent to-obsidiana to-95%" />
       </div>
 
+      {/* Tapa el borde del escenario, que cae en fracciones de píxel */}
+      <div aria-hidden className="relative -mt-1.5 h-2 bg-obsidiana" />
+
       <div className="relative -mt-14 flex flex-wrap items-end justify-between gap-x-16 gap-y-8 px-[max(3%,20px)]">
         <p className="max-w-[660px] flex-[1_1_480px] text-pretty text-[clamp(22px,2.1vw,30px)] leading-[1.35]">{t("subtitle")}</p>
         <div className="flex flex-wrap gap-3.5">
