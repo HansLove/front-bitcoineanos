@@ -31,8 +31,8 @@ export function TuVolcan() {
       </div>
 
       <div className={`${s.mini} relative mx-auto mt-6 max-w-[1240px] overflow-hidden`}>
-        <Image src="/volcan/frio.webp" alt="" width={2059} height={1117} sizes="(max-width: 760px) 640px, 1240px" />
-        <Image src="/volcan/encendido.webp" alt={t("alt", { semana, plazo })} width={2059} height={1117} sizes="(max-width: 760px) 640px, 1240px" style={{ WebkitMaskImage: mascara, maskImage: mascara }} />
+        <Image src="/volcan/dormido.webp" alt="" width={2880} height={1562} quality={90} sizes="(max-width: 760px) 640px, 1240px" />
+        <Image src="/volcan/erupcion.webp" alt={t("alt", { semana, plazo })} width={2880} height={1562} quality={90} sizes="(max-width: 760px) 640px, 1240px" style={{ WebkitMaskImage: mascara, maskImage: mascara }} />
         <div aria-hidden className="absolute inset-x-0 bottom-0 h-[90px] bg-gradient-to-b from-transparent to-obsidiana" />
         <div aria-hidden className="absolute inset-0" style={{ background: "linear-gradient(#0b0a0a, rgba(11,10,10,0) 18%), linear-gradient(90deg, #0b0a0a, rgba(11,10,10,0) 14%, rgba(11,10,10,0) 86%, #0b0a0a)" }} />
       </div>

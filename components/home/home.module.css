@@ -1,6 +1,13 @@
-.stage { height: 54.2vw; max-height: 1040px; }
+.stage {
+  height: 54.2vw; max-height: 1040px;
+  background:
+    radial-gradient(38% 58% at 50% 34%, rgba(255, 98, 24, .34), rgba(255, 80, 16, .15) 42%, rgba(255, 70, 10, .045) 72%, transparent),
+    radial-gradient(60% 80% at 0% 80%, rgba(40, 96, 150, .16), transparent),
+    radial-gradient(60% 80% at 100% 80%, rgba(170, 72, 34, .14), transparent),
+    #0a090b;
+}
 .vol { position: absolute; left: 0; bottom: 0; width: 100%; max-width: none; height: auto; }
-.words { top: 15%; justify-content: space-between; padding: 0 3%; font-size: clamp(64px, 11.6vw, 220px); }
+.words { top: 15%; justify-content: space-between; padding: 0 3%; font-size: clamp(64px, 10.4vw, 200px); }
 .mini { height: 640px; }
 .mini img { position: absolute; left: 0; bottom: 0; width: 100%; max-width: none; height: auto; }
 
@@ -8,23 +15,21 @@
   .stage { height: 650px; }
   .vol {
     width: 920px; left: 50%; margin-left: -470px;
-    -webkit-mask-image: linear-gradient(transparent 3%, #000 24%);
-    mask-image: linear-gradient(transparent 3%, #000 24%);
+    -webkit-mask-image: linear-gradient(transparent, #000 12%);
+    mask-image: linear-gradient(transparent, #000 12%);
   }
   .words { top: 92px; z-index: 2; justify-content: center; gap: .24em; font-size: 17vw; }
   .mini { height: 300px; }
   .mini img { width: 640px; left: 50%; margin-left: -325px; }
 }
 
-.late { animation: late 7s ease-in-out infinite; }
 .brasa { position: absolute; border-radius: 50%; background: #ff9a4d; opacity: 0; animation: brasa 6s linear infinite; }
-@keyframes late { 0%, 100% { opacity: 1 } 50% { opacity: .7 } }
 @keyframes brasa {
   from { transform: translate(0, 0); opacity: 0 }
   15% { opacity: 1 }
   to { transform: translate(var(--dx), -240px); opacity: 0 }
 }
-@media (prefers-reduced-motion: reduce) { .late, .brasa { animation: none } }
+@media (prefers-reduced-motion: reduce) { .brasa { animation: none } }
 
 .rango { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 44px; margin: 0; background: transparent; cursor: pointer; }
 .rango::-webkit-slider-runnable-track { height: 2px; background: #6b5a4e; }
