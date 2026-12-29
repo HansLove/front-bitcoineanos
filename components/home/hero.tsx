@@ -31,7 +31,7 @@ export function Hero() {
             />
           ))}
         </div>
-        <div aria-hidden className="absolute inset-x-0 bottom-0 h-[38%] bg-gradient-to-b from-transparent to-obsidiana" />
+        <div aria-hidden className="absolute inset-x-0 -bottom-px h-[38%] bg-gradient-to-b from-transparent to-obsidiana to-95%" />
       </div>
 
       <div className="relative -mt-14 flex flex-wrap items-end justify-between gap-x-16 gap-y-8 px-[max(3%,20px)]">

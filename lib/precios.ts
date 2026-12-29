@@ -51,7 +51,7 @@ export async function getPrecios(): Promise<SeriePrecios> {
 
     return {
       start: new Date(velas[0][0] * 1000).toISOString().slice(0, 10),
-      updated: new Date().toISOString().slice(0, 10),
+      updated: new Intl.DateTimeFormat("en-CA", { timeZone: "America/Mexico_City" }).format(new Date()),
       prices,
     }
   } catch (e) {
